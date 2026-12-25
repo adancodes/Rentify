@@ -49,7 +49,7 @@ Total Price = Daily Price × Rental Days × Quantity
 Rentify/
 ├── frontend/
 │   ├── public/
-│   │   └── images/                # 10 local SVG product images
+│   │   └── images/          
 │   ├── src/
 │   │   ├── components/
 │   │   │   ├── Footer.jsx
@@ -57,8 +57,8 @@ Rentify/
 │   │   │   ├── ProductCard.jsx
 │   │   │   └── ProtectedRoute.jsx
 │   │   ├── context/
-│   │   │   ├── AuthContext.jsx    # Login/logout state
-│   │   │   └── CartContext.jsx    # Cart state + localStorage
+│   │   │   ├── AuthContext.jsx   
+│   │   │   └── CartContext.jsx    
 │   │   ├── pages/
 │   │   │   ├── HomePage.jsx
 │   │   │   ├── LoginPage.jsx
@@ -70,11 +70,10 @@ Rentify/
 │   │   │   ├── OrderConfirmationPage.jsx
 │   │   │   └── MyOrdersPage.jsx
 │   │   ├── services/
-│   │   │   └── api.js             # Functions that call the backend API
+│   │   │   └── api.js    
 │   │   ├── App.jsx
 │   │   ├── main.jsx
 │   │   └── index.css
-│   ├── .env.example
 │   ├── index.html
 │   ├── package.json
 │   ├── vercel.json
@@ -82,13 +81,13 @@ Rentify/
 │
 ├── backend/
 │   ├── config/
-│   │   └── db.js                  # MongoDB connection
+│   │   └── db.js         
 │   ├── controllers/
 │   │   ├── authController.js
 │   │   ├── productController.js
 │   │   └── orderController.js
 │   ├── middleware/
-│   │   └── authMiddleware.js      # Verifies JWT token
+│   │   └── authMiddleware.js   
 │   ├── models/
 │   │   ├── User.js
 │   │   ├── Product.js
@@ -98,8 +97,7 @@ Rentify/
 │   │   ├── productRoutes.js
 │   │   └── orderRoutes.js
 │   ├── seed/
-│   │   └── seedProducts.js        # Inserts 10 sample products into MongoDB
-│   ├── .env.example
+│   │   └── seedProducts.js  
 │   ├── package.json
 │   ├── server.js
 │   └── vercel.json
